@@ -22,12 +22,12 @@ export const NAV_LINKS: NavLink[] = [
 ];
 
 export const MODELS: AIModel[] = [
-  { id: '1', name: 'GPT-4o', category: 'text', description: 'Самая мощная языковая модель для любых задач.', icon: 'MessageSquare' },
-  { id: '2', name: 'Midjourney v6', category: 'image', description: 'Фотореалистичные изображения высокого качества.', icon: 'ImageIcon' },
-  { id: '3', name: 'Claude 3.5 Sonnet', category: 'code', description: 'Эталон в написании кода и логических задачах.', icon: 'Code' },
+  { id: '1', name: 'GPT', category: 'text', description: 'Самая мощная языковая модель для любых задач.', icon: 'MessageSquare' },
+  { id: '2', name: 'Midjourney', category: 'image', description: 'Фотореалистичные изображения высокого качества.', icon: 'ImageIcon' },
+  { id: '3', name: 'Claude', category: 'code', description: 'Эталон в написании кода и логических задачах.', icon: 'Code' },
   { id: '4', name: 'Suno AI', category: 'audio', description: 'Создание полноценных песен из текста.', icon: 'Music' },
-  { id: '5', name: 'Luma Dream Machine', category: 'video', description: 'Генерация кинематографичных видео.', icon: 'Video' },
-  { id: '6', name: 'Stable Diffusion XL', category: 'image', description: 'Полный контроль над генерацией изображений.', icon: 'ImageIcon' },
+  { id: '5', name: 'Sora', category: 'video', description: 'Генерация кинематографичных видео.', icon: 'Video' },
+  { id: '6', name: 'Kling', category: 'image', description: 'Полный контроль над генерацией изображений.', icon: 'ImageIcon' },
 ];
 
 export const SHOWCASE: ShowcaseExample[] = [
