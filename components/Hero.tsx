@@ -13,11 +13,11 @@ const Hero: React.FC = () => {
       <div className="container mx-auto px-6 relative z-10 text-center">
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-white/10 text-indigo-400 text-sm font-semibold mb-8 animate-bounce">
           <Sparkles size={16} />
-          <span>40+ топовых нейросетей в одной подписке</span>
+          <span>40+ топовых нейросетей в одной подписке от 890р/мес.</span>
         </div>
         
         <h1 className="text-5xl md:text-8xl font-extrabold tracking-tight mb-8 leading-[1.1]">
-          Будущее интеллекта <br />
+          ИИ <br />
           <span className="gradient-text">уже в ваших руках</span>
         </h1>
         
